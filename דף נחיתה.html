@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>آخر الشقق المتبقية – مشروع فاخر في معالوت ترشيحا / كفر وَرْديم</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="مشروع سكني فاخر بجودة بناء عالية وتصميم معماري راقٍ في معالوت ترشيحا / كفر ورديم. طريقة دفع خاصة 20/80: 20٪ عند التوقيع و80٪ عند استلام المفاتيح. سجّل الآن.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="آخر الشقق المتبقية – مشروع فاخر في معالوت ترشيحا / كفر وَرْديم">
+  <meta property="og:description" content="جودة بناء عالية، تشطيب فاخر، وطريقة دفع 20/80. سجّل الآن!">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <style>
+    :root{
+      --bg:#0f172a;          /* slate-900 */
+      --card:#111827cc;      /* semi-transparent slate-800 */
+      --accent:#f59e0b;      /* amber-500 */
+      --accent-2:#fde68a;    /* amber-200 */
+      --text:#f8fafc;        /* slate-50 */
+      --muted:#cbd5e1;       /* slate-300 */
+      --ok:#10b981;          /* emerald-500 */
+      --error:#ef4444;       /* red-500 */
+      --input:#1f2937;       /* slate-700 */
+      --border:#334155;      /* slate-600 */
+      --shadow: 0 20px 50px rgba(0,0,0,.35);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(245,158,11,.15), transparent 60%),
+        radial-gradient(1000px 500px at -10% 110%, rgba(16,185,129,.12), transparent 60%),
+        linear-gradient(160deg, #0b1022, #0f172a 30%, #0b1324 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      padding:24px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      max-width:1100px;
+      margin:0 auto;
+    }
+    .brand{
+      display:flex; gap:12px; align-items:center;
+      font-weight:700; letter-spacing:.5px;
+    }
+    .logo{
+      width:40px;height:40px;border-radius:10px;
+      background:
+        conic-gradient(from 220deg at 50% 50%, var(--accent), var(--accent-2), var(--ok), var(--accent));
+      box-shadow:0 6px 20px rgba(245,158,11,.35), inset 0 0 30px rgba(255,255,255,.15);
+    }
+    .hero{
+      max-width:1100px; margin:12px auto 32px; padding:0 24px; display:grid; grid-template-columns: 1.2fr .9fr; gap:32px;
+    }
+    @media (max-width: 980px){
+      .hero{ grid-template-columns: 1fr; }
+    }
+    .headline{
+      background: linear-gradient(180deg, rgba(17,24,39,.6), rgba(17,24,39,.2));
+      border:1px solid var(--border);
+      padding:28px; border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    h1{
+      margin:0 0 12px; font-size:clamp(24px, 3.2vw, 44px); line-height:1.25;
+      background: linear-gradient(90deg, var(--text), var(--accent-2));
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .tags{
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; margin-bottom:4px;
+    }
+    .tag{
+      padding:6px 10px; border-radius:999px; border:1px solid var(--border);
+      background: rgba(255,255,255,.04); color:var(--muted); font-size:13px;
+    }
+    .features{
+      display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin-top:18px;
+    }
+    @media (max-width: 720px){
+      .features{ grid-template-columns: 1fr; }
+    }
+    .feature{
+      border:1px solid var(--border);
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border-radius:12px; padding:14px 14px 12px; position:relative;
+    }
+    .feature b{ color:var(--accent-2) }
+    .deal{
+      margin-top:18px; padding:14px; border-radius:12px; border:1px dashed var(--accent);
+      background: rgba(245,158,11,.08);
+    }
+    .deal b{ color:var(--accent-2) }
+    .form-card{
+      background: linear-gradient(180deg, rgba(17,24,39,.85), rgba(17,24,39,.6));
+      border:1px solid var(--border);
+      border-radius:var(--radius); padding:22px;
+      box-shadow:var(--shadow);
+      position:relative; overflow:hidden;
+    }
+    .form-card::after{
+      content:""; position:absolute; inset:auto auto -120px -120px; width:260px;height:260px; border-radius:50%;
+      background:radial-gradient(closest-side, rgba(245,158,11,.15), transparent);
+      filter: blur(8px);
+    }
+    .form-card h2{
+      margin:0 0 12px; font-size:22px;
+    }
+    .sub{
+      margin:0 0 16px; color:var(--muted); font-size:14px;
+    }
+    label{ display:block; font-size:14px; margin:12px 0 6px; color:var(--muted) }
+    input, select, button, textarea{
+      width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:var(--input); color:var(--text);
+      font-size:15px;
+    }
+    input::placeholder{ color:#94a3b8 }
+    .grid-2{ display:grid; grid-template-columns: 1fr 1fr; gap:12px }
+    @media (max-width:640px){ .grid-2{ grid-template-columns: 1fr } }
+    .hint{ font-size:12px; color:#9ca3af; margin-top:6px }
+    .cta{
+      margin-top:16px; display:flex; gap:10px; align-items:center;
+    }
+    .cta button{
+      cursor:pointer; font-weight:700; letter-spacing:.2px;
+      background: linear-gradient(90deg, var(--accent), #fbbf24);
+      color:#111827; border-color:transparent; box-shadow: 0 8px 30px rgba(245,158,11,.4);
+      transition: transform .08s ease-in-out;
+    }
+    .cta button:active{ transform: translateY(1px) }
+    .trust{
+      margin-top:16px; display:flex; gap:8px; align-items:center; color:var(--muted); font-size:12px
+    }
+    .bullets{ margin-top:18px; color:var(--muted); font-size:14px }
+    .bullets li{ margin-bottom:6px }
+    footer{
+      max-width:1100px; margin:24px auto 40px; padding:0 24px; color:#94a3b8; font-size:12px; text-align:center
+    }
+    .badge{
+      display:inline-block; padding:4px 10px; border-radius:999px; border:1px solid var(--border); background:rgba(255,255,255,.04); margin-top:4px
+    }
+    /* Simple toast */
+    .toast{
+      position:fixed; bottom:24px; inset-inline:24px auto; max-width:420px; background:#111827; color:#e5e7eb; border:1px solid var(--border);
+      padding:12px 14px; border-radius:12px; box-shadow:var(--shadow); display:none
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>مشروع سكني فاخر</div>
+    </div>
+    <div class="badge">معالوت ترشيحا · كفر وَرْديم</div>
+  </header>
+
+  <main class="hero">
+    <section class="headline">
+      <h1>آخر الشقق المتبقية في مشروع فاخر بجودة بناء عالية وتصميم معماري راقٍ</h1>
+      <p>تشطيب فاخر بمستويات عالية، مع عزل ممتاز وواجهات حديثة. فرصة مثالية للسكن الراقي في بيئة هادئة وقريبة من الطبيعة والخدمات.</p>
+
+      <div class="tags" aria-label="مزايا">
+        <span class="tag">تصميم معماري مميز</span>
+        <span class="tag">جودة بناء مرتفعة</span>
+        <span class="tag">رُتب تشطيب عالية</span>
+        <span class="tag">موقع ممتاز</span>
+      </div>
+
+      <div class="features">
+        <div class="feature"><b>طريقة دفع خاصة 20/80</b><br>20٪ عند التوقيع · 80٪ عند استلام المفاتيح</div>
+        <div class="feature"><b>مرونة في الميزانية</b><br>خيارات شقق متنوعة تناسب احتياجاتك</div>
+        <div class="feature"><b>جاهزية عالية</b><br>تقدم إنجاز متقدم ومعايير بناء صارمة</div>
+      </div>
+
+      <div class="deal" role="note"><b>عرض محدود:</b> احجز الآن واحصل على أولوية في اختيار الشقة المناسبة لك.</div>
+
+      <ul class="bullets">
+        <li>بيئة سكنية هادئة وقريبة من الطبيعة</li>
+        <li>قرب خدمات، مدارس، ومراكز تسوّق</li>
+        <li>موقف سيارات ومخازن بحسب المواصفات</li>
+      </ul>
+    </section>
+
+    <aside class="form-card" aria-label="نموذج اهتمام">
+      <h2>سجّل اهتمامك الآن</h2>
+      <p class="sub">املأ التفاصيل لنعود إليك بكل المعلومات والأسعار وخيارات الشقق المتاحة.</p>
+
+      <form id="leadForm" action="#" method="post" novalidate>
+        <div class="grid-2">
+          <div>
+            <label for="fullName">الاسم الكامل</label>
+            <input id="fullName" name="fullName" type="text" placeholder="مثال: أحمد محمد" required>
+          </div>
+          <div>
+            <label for="nationalId">رقم الهوية</label>
+            <input id="nationalId" name="nationalId" type="text" placeholder="______" inputmode="numeric" minlength="5" maxlength="15" required>
+            <div class="hint">لن نستخدم رقم الهوية إلا للتحقق من الجدية ومنع التسجيلات المكررة.</div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="budget">الميزانية المتوقعة</label>
+            <select id="budget" name="budget" required>
+              <option value="" selected disabled>اختر مجال الميزانية</option>
+              <option value="under-1.2m">أقل من 1.2M ₪</option>
+              <option value="1.2-1.6m">1.2M – 1.6M ₪</option>
+              <option value="1.6-2.0m">1.6M – 2.0M ₪</option>
+              <option value="above-2.0m">أكثر من 2.0M ₪</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="notes">ملاحظات (اختياري)</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="أخبرنا ما الذي تبحث عنه بالضبط (عدد الغرف، طابق، اتجاه...)"></textarea>
+
+        <div class="cta">
+          <button type="submit">أرسل التفاصيل الآن</button>
+        </div>
+
+        <div class="trust">
+          <span aria-hidden="true">🔒</span> بياناتك محفوظة ولن تُشارك مع أطراف ثالثة.
+        </div>
+      </form>
+    </aside>
+  </main>
+
+  <footer>
+    © جميع الحقوق محفوظة. مشروع سكني فاخر – معالوت ترشيحا / كفر وَرْديم.
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">تم إرسال طلبك بنجاح. سنتواصل معك قريبًا.</div>
+
+  <script>
+    // Simple client-side validation and fake submit handler
+    const form = document.getElementById('leadForm');
+    const toast = document.getElementById('toast');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(form);
+
+      // Basic checks
+      const email = data.get('email')?.trim();
+      const name = data.get('fullName')?.trim();
+      const id = data.get('nationalId')?.trim();
+      const budget = data.get('budget');
+
+      let errors = [];
+      if(!name) errors.push('الاسم الكامل مطلوب');
+      if(!id || id.length < 5) errors.push('رقم الهوية غير صحيح');
+      if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push('البريد الإلكتروني غير صحيح');
+      if(!budget) errors.push('الميزانية مطلوبة');
+
+      if(errors.length){
+        alert('يرجى تصحيح الحقول التالية:\\n- ' + errors.join('\\n- '));
+        return;
+      }
+
+      // Simulate submit success (replace with real endpoint)
+      toast.style.display = 'block';
+      setTimeout(()=> toast.style.display='none', 3500);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
